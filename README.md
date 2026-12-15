@@ -94,6 +94,7 @@ This indicates that the displayed query's **result set** contains two columns. I
 
 ![Invalid ORDER BY column](screenshots/07-order-by-invalid-column.png)
 
+
 ### 5. Explore `UNION SELECT`
 
 The notes used a `UNION SELECT` test to combine rows from another query with the original query's results. In the observed DVWA lab, the output displayed usernames and password-hash values in the two result positions.
